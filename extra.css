@@ -88,3 +88,18 @@
 
 /* hero-wide 18.11.2026: suurel ekraanil kasvab hero tekstiplokk (päisega sama joon) */
 @media(min-width:1200px){.hero2.bgx .wrap>div:first-child{max-width:960px}.hero2.bgx p{max-width:720px}.hero2.bgx .lead2{font-size:21px}}
+
+/* research stats + quote (neutral-ai-mock) */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:28px}
+.stat{background:var(--navy);color:#fff;border-radius:14px;padding:24px 22px}
+.stat b{display:block;font-family:var(--condensed);font-weight:900;font-size:60px;line-height:1;color:#fff}
+.stat p{font-size:15px;line-height:1.45;margin:12px 0 0;color:#d6d9e3}
+.stat sup a{color:var(--amber);text-decoration:none;margin-left:2px}
+.srcs{font-size:13px;line-height:1.5;color:var(--muted);margin:18px 0 0;padding-left:18px}
+.srcs a{color:inherit}
+.welch{max-width:860px;margin:0 auto;text-align:center}
+.welch blockquote{font-family:var(--condensed);font-weight:900;font-size:clamp(38px,5.5vw,72px);line-height:1.02;margin:0;color:var(--ink)}
+.welch figcaption{color:var(--muted);margin-top:14px;font-size:15px}
+.welch p{font-size:20px;line-height:1.45;margin:26px auto 0;max-width:560px}
+@media(max-width:900px){.stats{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.stats{grid-template-columns:1fr}.stat b{font-size:48px}}
