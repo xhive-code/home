@@ -103,3 +103,27 @@
 .welch p{font-size:20px;line-height:1.45;margin:26px auto 0;max-width:560px}
 @media(max-width:900px){.stats{grid-template-columns:1fr 1fr}}
 @media(max-width:520px){.stats{grid-template-columns:1fr}.stat b{font-size:48px}}
+
+/* v3 mock: product-like visuals in steps, bigger team with video slots */
+.viz{margin-top:18px;background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:14px;font-size:13px;line-height:1.35;min-height:128px}
+.vz-chat span{display:block;padding:7px 10px;border-radius:10px;margin:0 0 6px;max-width:88%}
+.vz-chat .q{background:var(--navy);color:#fff}
+.vz-chat .a{background:var(--accent2);color:var(--ink);margin-left:auto}
+.vz-h{font-weight:700;margin-bottom:10px;color:var(--ink)}
+.vz-bar{display:grid;grid-template-columns:100px 1fr;align-items:center;gap:8px;margin:7px 0}
+.vz-bar i{font-style:normal;color:var(--muted)}
+.vz-bar b{display:block;height:10px;width:calc(var(--w) * 2.4);background:var(--navy);border-radius:5px}
+.vz-bar.hot b{background:var(--accent)}
+.vz-list{list-style:none;margin:0;padding:0}
+.vz-list li{padding:7px 0 7px 24px;position:relative;border-top:1px solid var(--line);color:var(--ink)}
+.vz-list li:first-child{border-top:0}
+.vz-list li::before{content:'✓';position:absolute;left:2px;color:var(--accent-deep);font-weight:700}
+.vz-list li.me::before{content:'●';color:var(--accent)}
+#team .team2{gap:28px;margin-top:32px}
+#team .team2 figure{margin:0}
+#team .team2 .vid{position:relative;margin-bottom:16px}
+#team .team2 .vid img{aspect-ratio:4/5;clip-path:none;border-radius:14px;margin:0}
+#team .team2 .play{position:absolute;left:14px;bottom:14px;background:var(--accent);color:var(--navy);font-weight:600;font-size:13px;padding:7px 13px;border-radius:99px}
+#team .team2 h3{font-size:22px}
+#team .team2 p{font-size:15px}
+#team h2{color:var(--cream)}
