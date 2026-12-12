@@ -26,3 +26,6 @@ function route(){var hs=location.hash;if(hs.indexOf('#/')==0){show(hs.slice(2)||
 window.addEventListener('hashchange',route);route();})();
 
 document.querySelectorAll('form[data-mailto]').forEach(function(f){f.addEventListener('submit',function(e){e.preventDefault();var d=new FormData(f),g=function(k){return (d.get(k)||'').toString().trim()};if(g('_gotcha'))return;var b=[f.querySelector('[name=name]').parentNode.firstChild.textContent.trim()+': '+g('name'),f.querySelector('[name=company]').parentNode.firstChild.textContent.trim()+': '+g('company'),f.querySelector('[name=email]').parentNode.firstChild.textContent.trim()+': '+g('email'),'',g('message')].join('\n');location.href='mailto:'+f.dataset.mailto+'?subject='+encodeURIComponent(g('_subject'))+'&body='+encodeURIComponent(b);});});
+
+// open collapsed sources when a footnote is clicked
+document.querySelectorAll("sup a[href^='#src']").forEach(function(a){a.addEventListener('click',function(){var d=document.querySelector('.srcbox');if(d)d.open=true;});});

@@ -150,3 +150,12 @@ mark{background:#ffe066;color:#050c26;padding:0 3px;border-radius:3px}
 .xf-brief{margin:14px 0 0}.xf-brief a{color:var(--accent)}
 @media(max-width:900px){.offer{grid-template-columns:1fr 1fr}.sees{grid-template-columns:1fr}}
 @media(max-width:520px){.offer{grid-template-columns:1fr}}
+
+/* v3 spec: founders, sources, trust strip */
+.inpilot{font-size:14px;font-style:italic;color:var(--accent-deep);margin-top:8px}
+.srcbox{margin-top:10px}.srcbox summary{cursor:pointer;font-size:13px;color:var(--muted)}.srcbox .srcs{font-size:13px;margin-top:8px}
+.sec-strip{background:#050c26;color:#e3e6ef;padding:18px 0;border-top:1px solid rgba(255,255,255,.08)}
+.sec-strip .wrap{display:flex;flex-wrap:wrap;gap:12px 26px;align-items:center;justify-content:center}
+.sec-strip .si{display:inline-flex;gap:8px;align-items:center;font-size:14px;color:#e3e6ef}
+.sec-strip .si svg{width:18px;height:18px;flex:none;color:var(--accent)}
+.sec-strip a.si-link{color:var(--accent);font-weight:600;text-decoration:none}
