@@ -169,3 +169,13 @@ mark{background:#ffe066;color:#050c26;padding:0 3px;border-radius:3px}
 .proofline{font-weight:600;color:var(--accent-deep);margin:6px 0 0}
 .diffline{font-size:18px;font-weight:600;margin:6px 0 10px}
 .diffline .xh-link{font-size:15px;font-weight:500;margin-left:8px}
+
+/* v9 (spec v5) */
+#experts .story{max-width:860px;margin:24px 0 0}
+#experts .story .quote{font-size:21px;line-height:1.5}
+#experts .story figcaption{font-size:13px}
+#experts .story-end{margin-top:22px;font-weight:600}
+#research{padding-top:8px}
+.offer>div.smaller{grid-column:1/-1;background:transparent;border:2px dashed var(--navy);color:var(--ink)}
+.offer>div.smaller dd{color:var(--ink)}
+.offer>div.smaller dt{color:var(--accent-deep)}
