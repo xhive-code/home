@@ -164,3 +164,8 @@ mark{background:#ffe066;color:#050c26;padding:0 3px;border-radius:3px}
 .prob-stats{margin-top:36px}
 .prob-stats .stats{margin-top:14px}
 #how .lead{max-width:780px}
+
+/* v8 (spec v4) */
+.proofline{font-weight:600;color:var(--accent-deep);margin:6px 0 0}
+.diffline{font-size:18px;font-weight:600;margin:6px 0 10px}
+.diffline .xh-link{font-size:15px;font-weight:500;margin-left:8px}
