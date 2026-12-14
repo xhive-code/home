@@ -192,3 +192,6 @@ mark{background:#ffe066;color:#050c26;padding:0 3px;border-radius:3px}
 .role .rl{display:block;font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--accent-deep);margin-top:8px}
 @media(max-width:900px){.grid.g4{grid-template-columns:1fr 1fr}}
 @media(max-width:640px){.cmp,.grid.g4{grid-template-columns:1fr}}
+
+/* v13 shorter */
+#experts .cmp-h{margin:40px 0 4px;font-size:24px}
