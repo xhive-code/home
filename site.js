@@ -25,7 +25,15 @@ function show(v){var ok=false;V.forEach(function(x){if(x.getAttribute('data-v')=
 function route(){var hs=location.hash;if(hs.indexOf('#/')==0){show(hs.slice(2)||'home');window.scrollTo(0,0);}else if(hs.length>1&&hs!='#en'&&hs!='#et'){var t=document.getElementById(hs.slice(1));if(t){var p=t.closest('.view');show(p?p.getAttribute('data-v'):'home');t.scrollIntoView();}else show('home');}else show('home');window.dispatchEvent(new Event('resize'));}
 window.addEventListener('hashchange',route);route();})();
 
-document.querySelectorAll('form[data-mailto]').forEach(function(f){f.addEventListener('submit',function(e){e.preventDefault();var d=new FormData(f),g=function(k){return (d.get(k)||'').toString().trim()};if(g('_gotcha'))return;var b=[f.querySelector('[name=name]').parentNode.firstChild.textContent.trim()+': '+g('name'),f.querySelector('[name=company]').parentNode.firstChild.textContent.trim()+': '+g('company'),f.querySelector('[name=email]').parentNode.firstChild.textContent.trim()+': '+g('email'),'',g('message')].join('\n');location.href='mailto:'+f.dataset.mailto+'?subject='+encodeURIComponent(g('_subject'))+'&body='+encodeURIComponent(b);});});
+document.querySelectorAll('form[data-mailto]').forEach(function(f){var busy=false,st=f.querySelector('.xf-status'),btn=f.querySelector('button[type=submit]');
+function g(k){return (new FormData(f).get(k)||'').toString().trim()}
+function say(t,c){st.className='xf-status '+c;st.textContent=t;st.hidden=false;}
+function fail(){var b=[g('name'),g('company'),g('email'),'',g('message')].join('\n');say(f.dataset.fail+' ','bad');var a=document.createElement('a');a.href='mailto:'+f.dataset.mailto+'?subject='+encodeURIComponent(g('_subject'))+'&body='+encodeURIComponent(b);a.textContent=f.dataset.mailto;st.appendChild(a);}
+f.addEventListener('submit',function(e){e.preventDefault();if(busy||g('_gotcha'))return;busy=true;btn.disabled=true;say(f.dataset.sending,'');
+var c=new AbortController(),t=setTimeout(function(){c.abort()},15000);
+fetch('https://formsubmit.co/ajax/'+f.dataset.mailto,{method:'POST',signal:c.signal,headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify({name:g('name'),company:g('company'),email:g('email'),message:g('message'),_replyto:g('email'),_subject:g('_subject')+' – '+g('company'),_template:'table'})})
+.then(function(r){return r.json().then(function(j){if(!r.ok||String(j.success)!=='true')throw new Error('not sent')})})
+.then(function(){say(f.dataset.ok,'ok');f.reset();}).catch(fail).then(function(){clearTimeout(t);busy=false;btn.disabled=false;});});});
 
 // open collapsed sources when a footnote is clicked
 document.querySelectorAll("sup a[href^='#src']").forEach(function(a){a.addEventListener('click',function(){var d=document.querySelector('.srcbox');if(d)d.open=true;});});

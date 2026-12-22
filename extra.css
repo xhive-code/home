@@ -195,3 +195,4 @@ mark{background:#ffe066;color:#050c26;padding:0 3px;border-radius:3px}
 
 /* v13 shorter */
 #experts .cmp-h{margin:40px 0 4px;font-size:24px}
+.final .xf .xf-status{margin:0;max-width:none;font-size:15px;font-weight:600;color:#fff}.xf-status.ok,.xf-status.bad{border:1px solid rgba(255,255,255,.3);border-left:4px solid var(--accent);border-radius:8px;padding:12px 14px}.xf-status a{color:inherit;text-decoration:underline}.xf button:disabled{opacity:.6}

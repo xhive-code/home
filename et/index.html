@@ -16,9 +16,9 @@
 
 <meta name='description' content='Xhive räägib teie inimestega ja kaardistab, kuidas töö päriselt käib. Saate selge plaani, mida lihtsustada, digitaliseerida või automatiseerida.'>
 <script type='application/ld+json'>{"@context": "https://schema.org", "@type": "Organization", "name": "Xhive", "url": "https://xhive.ai/", "logo": "https://xhive.ai/brand/xhive-app-icon.png", "sameAs": ["https://www.linkedin.com/company/xhive-ai/"]}</script>
-<link rel='stylesheet' href='../style.css?v=19'>
-<link rel='stylesheet' href='../demo.css?v=19'>
-<link rel='stylesheet' href='../extra.css?v=19'>
+<link rel='stylesheet' href='../style.css?v=20'>
+<link rel='stylesheet' href='../demo.css?v=20'>
+<link rel='stylesheet' href='../extra.css?v=20'>
 </head>
 <body>
 <header><div class='wrap'><a class='logo' href='#/'><img src='../brand/xhive-logo.svg' alt='Xhive'></a>
@@ -84,15 +84,16 @@
 <div class='eyebrow'>Järgmine samm</div>
 <h2>Kuidas teie tiim <em>päriselt töötab?</em></h2>
 <p>Jätke oma andmed. Ragmar kirjutab teile ühe tööpäeva jooksul. Ütleme ausalt, kas saame aidata.</p>
-<form class='xf' action='mailto:ragmar@xhive.ai' method='POST' data-mailto='ragmar@xhive.ai'>
+<form class='xf' action='mailto:ragmar@xhive.ai' method='POST' data-mailto='ragmar@xhive.ai' data-sending='Saadan…' data-ok='Aitäh! Teie kiri on saadetud. Ragmar vastab ühe tööpäeva jooksul.' data-fail='Vormi saatmine ei õnnestunud. Palun kirjutage Ragmarile:'>
 <input type='hidden' name='_subject' value='Xhive: päring kodulehelt'>
 <input type='text' name='_gotcha' class='xf-hp' tabindex='-1' autocomplete='off' aria-hidden='true'>
 <div class='xf-row'><label>Nimi<input name='name' required autocomplete='name'></label><label>Ettevõte<input name='company' required autocomplete='organization'></label></div>
 <label>Töö e-post<input type='email' name='email' required autocomplete='email'></label>
 <label>Mis on üks korduv probleem, mis täna takistab kasvu või tõstab kulusid? <span>(valikuline)</span><textarea name='message' rows='3' maxlength='600'></textarea></label>
 <button class='xh-btn xh-btn--primary' type='submit'>Võtke meiega ühendust<span class='xh-btn__x' aria-hidden='true'></span></button>
+<p class='xf-status' role='status' aria-live='polite' hidden></p>
 <p class='xf-brief' hidden><a href='#'>Laadige alla üheleheküljeline piloodi kirjeldus, mida saate jagada IT- ja personaliosakonna ning töötajate esindajatega</a></p>
-<p class='xf-note'>Kasutame teie andmeid ainult selleks, et teiega ühendust võtta. Võite kirjutada ka: <a href='mailto:ragmar@xhive.ai'>ragmar@xhive.ai</a></p>
+<p class='xf-note'>Kasutame teie andmeid ainult selleks, et teiega ühendust võtta. Vormi edastab teenus FormSubmit. Võite kirjutada ka: <a href='mailto:ragmar@xhive.ai'>ragmar@xhive.ai</a></p>
 </form>
 </div></section>
 
@@ -250,7 +251,7 @@
 <div class='sec-strip' aria-label='Turvalisus ja andmed'><div class='wrap'><span class='si'><svg viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round' aria-hidden='true'><path d='M12 2l8 3v6c0 5-3.5 9.5-8 11-4.5-1.5-8-6-8-11V5z'/></svg>Eesti ettevõte, kehtib ELi õigus</span><span class='si'><svg viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round' aria-hidden='true'><path d='M5 11h14v10H5zM8 11V7a4 4 0 0 1 8 0v4'/></svg>Konfidentsiaalsus- ja andmetöötlusleping enne igat pilooti</span><span class='si'><svg viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round' aria-hidden='true'><path d='M12 3a9 9 0 1 0 0 18a9 9 0 1 0 0-18M5.6 5.6l12.8 12.8'/></svg>Teie andmetel AI-mudeleid ei treenita</span><span class='si'><svg viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round' aria-hidden='true'><path d='M4 4h16v6H4zM4 14h16v6H4zM8 7h.01M8 17h.01'/></svg>AI-abilised töötavad teie tööriistades</span><a class='si si-link' href='#/kkk'>Turvalisuse ja andmete seis →</a></div></div>
 <footer><div class='wrap'><a href='#/'>Xhive</a><a href='#/meetod' data-f='meetod'>Meetod</a><a href='#/kkk' data-f='kkk'>KKK</a><a href='https://www.linkedin.com/company/xhive-ai/' target='_blank' rel='noopener' aria-label='Xhive LinkedInis'><svg width='16' height='16' viewBox='0 0 24 24' fill='currentColor' aria-hidden='true' style='vertical-align:-3px;margin-right:6px'><path d='M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.850 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z'/></svg>LinkedIn</a>© Xhive</div></footer>
 
-<script src='../site.js?v=19'></script>
-<script src='../demo-v4.js?v=19'></script>
+<script src='../site.js?v=20'></script>
+<script src='../demo-v4.js?v=20'></script>
 </body>
 </html>
